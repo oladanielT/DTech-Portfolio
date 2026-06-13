@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e1535"/>
+      <stop offset="1" stop-color="#0a0a0f"/>
+    </linearGradient>
+    <linearGradient id="face" x1="200" y1="80" x2="200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3d3560"/>
+      <stop offset="1" stop-color="#2a2445"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6c63ff"/>
+      <stop offset="1" stop-color="#00d4aa"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg)"/>
+  <circle cx="200" cy="200" r="140" fill="url(#face)"/>
+  <ellipse cx="200" cy="175" rx="70" ry="80" fill="#4a4068"/>
+  <rect x="130" y="250" width="140" height="100" rx="20" fill="#3d3560"/>
+  <circle cx="170" cy="175" r="8" fill="#f4f3ff"/>
+  <circle cx="230" cy="175" r="8" fill="#f4f3ff"/>
+  <path d="M175 210 Q200 228 225 210" stroke="#8b85ff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <rect x="60" y="320" width="280" height="56" rx="12" fill="rgba(108,99,255,0.15)" stroke="rgba(108,99,255,0.3)"/>
+  <text x="200" y="355" text-anchor="middle" fill="#8b85ff" font-family="system-ui,sans-serif" font-size="16" font-weight="600">Daniel � Full Stack Dev</text>
+  <circle cx="340" cy="60" r="30" fill="url(#accent)" opacity="0.3"/>
+  <circle cx="60" cy="340" r="20" fill="#00d4aa" opacity="0.2"/>
+</svg>

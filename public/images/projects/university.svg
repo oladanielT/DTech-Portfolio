@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a0f1a"/>
+      <stop offset="1" stop-color="#151d2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="0" y="0" width="180" height="500" fill="#0d1320"/>
+  <rect x="20" y="40" width="140" height="36" rx="8" fill="rgba(108,99,255,0.2)"/>
+  <text x="38" y="63" fill="#8b85ff" font-family="system-ui,sans-serif" font-size="12" font-weight="600">Student Portal</text>
+  <rect x="20" y="100" width="140" height="32" rx="6" fill="rgba(108,99,255,0.35)"/>
+  <text x="38" y="121" fill="#f4f3ff" font-family="system-ui,sans-serif" font-size="11">Dashboard</text>
+  <rect x="20" y="145" width="140" height="32" rx="6" fill="rgba(255,255,255,0.04)"/>
+  <text x="38" y="166" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">Courses</text>
+  <rect x="20" y="190" width="140" height="32" rx="6" fill="rgba(255,255,255,0.04)"/>
+  <text x="38" y="211" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">Grades</text>
+  <text x="210" y="70" fill="#f4f3ff" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Welcome back, Alex</text>
+  <rect x="210" y="100" width="180" height="100" rx="12" fill="rgba(108,99,255,0.1)" stroke="rgba(108,99,255,0.2)"/>
+  <text x="230" y="135" fill="#8b85ff" font-family="system-ui,sans-serif" font-size="28" font-weight="700">3.8</text>
+  <text x="230" y="158" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">Current GPA</text>
+  <rect x="410" y="100" width="180" height="100" rx="12" fill="rgba(0,212,170,0.1)" stroke="rgba(0,212,170,0.2)"/>
+  <text x="430" y="135" fill="#00d4aa" font-family="system-ui,sans-serif" font-size="28" font-weight="700">5</text>
+  <text x="430" y="158" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">Active Courses</text>
+  <rect x="610" y="100" width="150" height="100" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)"/>
+  <text x="630" y="135" fill="#f4f3ff" font-family="system-ui,sans-serif" font-size="28" font-weight="700">2</text>
+  <text x="630" y="158" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">Due This Week</text>
+  <rect x="210" y="230" width="550" height="220" rx="14" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.06)"/>
+  <text x="230" y="265" fill="#f4f3ff" font-family="system-ui,sans-serif" font-size="14" font-weight="600">Grade Overview</text>
+  <polyline points="250,400 320,350 390,370 460,300 530,320 600,260 720,280" stroke="#6c63ff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <polyline points="250,400 320,350 390,370 460,300 530,320 600,260 720,280 720,420 250,420" fill="rgba(108,99,255,0.1)"/>
+</svg>

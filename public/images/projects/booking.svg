@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a1628"/>
+      <stop offset="1" stop-color="#0f2847"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="60" y="50" width="320" height="400" rx="16" fill="#0d1f35" stroke="rgba(255,255,255,0.08)"/>
+  <text x="85" y="90" fill="#f4f3ff" font-family="system-ui,sans-serif" font-size="18" font-weight="600">BookWise</text>
+  <text x="85" y="115" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">March 2026</text>
+  <rect x="85" y="135" width="270" height="1" fill="rgba(255,255,255,0.06)"/>
+  <text x="95" y="165" fill="#64748b" font-family="monospace" font-size="11">MON TUE WED THU FRI</text>
+  <circle cx="175" cy="200" r="18" fill="#00d4aa" opacity="0.9"/>
+  <text x="168" y="205" fill="#0a0a0f" font-family="system-ui,sans-serif" font-size="12" font-weight="700">11</text>
+  <circle cx="215" cy="200" r="18" fill="rgba(255,255,255,0.06)"/>
+  <text x="209" y="205" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">12</text>
+  <circle cx="255" cy="200" r="18" fill="rgba(255,255,255,0.06)"/>
+  <text x="249" y="205" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">13</text>
+  <rect x="85" y="240" width="270" height="48" rx="8" fill="rgba(0,212,170,0.12)" stroke="rgba(0,212,170,0.3)"/>
+  <text x="100" y="270" fill="#00d4aa" font-family="system-ui,sans-serif" font-size="12">10:00 AM · Consultation</text>
+  <rect x="85" y="300" width="270" height="48" rx="8" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)"/>
+  <text x="100" y="330" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">2:30 PM · Available</text>
+  <rect x="400" y="50" width="340" height="400" rx="16" fill="#0d1f35" stroke="rgba(255,255,255,0.08)"/>
+  <text x="425" y="95" fill="#f4f3ff" font-family="system-ui,sans-serif" font-size="16" font-weight="600">Confirm Booking</text>
+  <rect x="425" y="120" width="290" height="60" rx="10" fill="rgba(108,99,255,0.1)" stroke="rgba(108,99,255,0.2)"/>
+  <text x="445" y="148" fill="#8b85ff" font-family="system-ui,sans-serif" font-size="13">Vitality Wellness Clinic</text>
+  <text x="445" y="168" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">Wed, Mar 11 · 10:00 AM</text>
+  <rect x="425" y="210" width="290" height="36" rx="8" fill="rgba(255,255,255,0.04)"/>
+  <rect x="425" y="260" width="290" height="36" rx="8" fill="rgba(255,255,255,0.04)"/>
+  <rect x="425" y="340" width="290" height="48" rx="10" fill="#6c63ff"/>
+  <text x="510" y="370" fill="#fff" font-family="system-ui,sans-serif" font-size="14" font-weight="600">Book Appointment</text>
+</svg>

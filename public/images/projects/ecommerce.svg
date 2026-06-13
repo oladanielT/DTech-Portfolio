@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f0a1a"/>
+      <stop offset="1" stop-color="#1e1535"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#6c63ff"/>
+      <stop offset="1" stop-color="#8b85ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <text x="80" y="80" fill="#f4f3ff" font-family="system-ui,sans-serif" font-size="28" font-weight="700">Urban Threads</text>
+  <text x="80" y="108" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="13">New Collection 2026</text>
+  <rect x="520" y="55" width="200" height="40" rx="20" fill="rgba(108,99,255,0.15)" stroke="rgba(108,99,255,0.3)"/>
+  <text x="575" y="80" fill="#8b85ff" font-family="system-ui,sans-serif" font-size="12">Shop All</text>
+  <rect x="80" y="140" width="200" height="260" rx="14" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="95" y="155" width="170" height="150" rx="8" fill="url(#card)" opacity="0.4"/>
+  <rect x="95" y="320" width="120" height="12" rx="4" fill="rgba(255,255,255,0.2)"/>
+  <rect x="95" y="340" width="60" height="14" rx="4" fill="#00d4aa" opacity="0.8"/>
+  <rect x="300" y="140" width="200" height="260" rx="14" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="315" y="155" width="170" height="150" rx="8" fill="#00d4aa" opacity="0.25"/>
+  <rect x="315" y="320" width="100" height="12" rx="4" fill="rgba(255,255,255,0.2)"/>
+  <rect x="315" y="340" width="55" height="14" rx="4" fill="#6c63ff" opacity="0.8"/>
+  <rect x="520" y="140" width="200" height="260" rx="14" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="535" y="155" width="170" height="150" rx="8" fill="#f472b6" opacity="0.25"/>
+  <rect x="535" y="320" width="110" height="12" rx="4" fill="rgba(255,255,255,0.2)"/>
+  <rect x="535" y="340" width="50" height="14" rx="4" fill="#f472b6" opacity="0.8"/>
+  <rect x="80" y="430" width="640" height="44" rx="10" fill="rgba(108,99,255,0.1)" stroke="rgba(108,99,255,0.2)"/>
+  <text x="340" y="458" fill="#8b85ff" font-family="system-ui,sans-serif" font-size="13">Free shipping on orders over £50</text>
+</svg>
